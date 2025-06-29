@@ -62,9 +62,11 @@ Each scenario was measured for 10 seconds. The FPS readings were averaged over t
 # Results
 [AT_Test_Results.xlsx](https://github.com/user-attachments/files/20970329/AT_Test_Results.xlsx)
 
-(placeholder chart 1 - Unity)
-(placeholder chart 2 - Godot)
-(placeholder chart 3 – Unity vs Godot)
+![UnityChart](https://github.com/user-attachments/assets/cb26bd88-c5c2-4b83-ac24-e42eb492cf3f)
+
+![GodotChart](https://github.com/user-attachments/assets/a84cdf17-1971-48f5-8117-6c22650ab7e4)
+
+![TotalChart](https://github.com/user-attachments/assets/5c67e985-4df5-44b6-a38e-c44992c71d16)
 
 
 # Evaluation
