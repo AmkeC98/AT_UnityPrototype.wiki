@@ -58,11 +58,34 @@ Each scenario was measured for 10 seconds. The FPS readings were averaged over t
 5 | Bouncing boxes | BoxCollider2D | Rigidbody2D | Yes movement  (bouncing) | 100 / 500 / 1000 / 5000 / 10000
 6 | Bouncing circles | CircleCollider2D | Rigidbody2D | Yes movement  (bouncing) | 100 / 500 / 1000 / 5000 / 10000
 
+
 # Results
 [AT_Test_Results.xlsx](https://github.com/user-attachments/files/20970329/AT_Test_Results.xlsx)
 
+(placeholder chart 1 - Unity)
+(placeholder chart 2 - Godot)
+(placeholder chart 3 – Unity vs Godot)
+
+
 # Evaluation
-..
+1. Unity maintains high FPS across (almost) all scenarios)
+- Unity consistently achieves FPS well above 300, even with 1000 objects.
+- Slight dips are visible as object count increases, but performance remains smooth.
+- Rectangle colliders perform slightly better than circle colliders at higher object counts.
+2. Godot caps around 60 FPS
+- It may have a vsync cap or internal framerate limiter enabled by default.
+- When object count rises above 1000, Godot's FPS dips, suggesting stable but capped performance.
+3. FPS is not linear to object count
+- Unity shows minor performance degradation as objects increase (especially from 500 to 1000).
+- Godot’s FPS remains almost flat, which can mask the real cost of physics calculations if not uncapped.
+
+
+# Conclusion
+- Unity outperforms Godot in raw FPS under identical 2D collision scenarios, especially with higher object counts.
+- Godot maintains consistent but capped FPS, likely due to built-in settings such as vsync or framerate limiting.
+- This indicates that Unity may be better suited for 2D games with high collision workloads if raw performance is a key factor.
+- Godot, while stable, may require advanced configuration to uncap framerate and more accurately reflect its physics engine’s raw performance.
+
 
 # References
 - Godot doubled its user base in month after Unity rolled out its controversial pricing update | Game World Observer. (2024, 27 maart). Game World Observer. https://gameworldobserver.com/2024/03/27/godot-doubled-user-base-after-unity-controversy
