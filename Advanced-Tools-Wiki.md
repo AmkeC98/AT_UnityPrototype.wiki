@@ -28,21 +28,21 @@ All objects were coded into the scene using a loop at the start of the game. Obj
 
 ## Variables tested
 Collider type:
--	BoxCollider2D
--	CircleCollider2D
+- BoxCollider2D
+- CircleCollider2D
 Body type:
--	Static (non-moving)
--	Rigidbody2D (falling and bouncing)
+- Static (non-moving)
+- Rigidbody2D (falling and bouncing)
 Object count:
--	100 objects
--	500 objects
--	1000 objects
--	5000 objects
--	10000 objects
+- 100 objects
+- 500 objects
+- 1000 objects
+- 5000 objects
+- 10000 objects
 Movement:
--	Static objects
--	Objects falling due to gravity or moving with a set velocity
--	Objects bouncing
+- Static objects
+- Objects falling due to gravity or moving with a set velocity
+- Objects bouncing
 
 ## FPS Measurement
 I used built-in FPS methods in both engines.
@@ -52,10 +52,15 @@ Each scenario was measured for 10 seconds. The FPS readings were averaged over t
 
 ## Test Scenarios
 1 | Static boxes | BoxCollider2D | Static | No movement | 100 / 500 / 1000 / 5000 / 10000
+
 2 | Static circles | CircleCollider2D | Static | No movement  | 100 / 500 / 1000 / 5000 / 10000
+
 3 | Falling boxes | BoxCollider2D | Rigidbody2D | Yes movement  (gravity) | 100 / 500 / 1000 / 5000 / 10000
+
 4 | Falling circles | CircleCollider2D | Rigidbody2D | Yes movement  (gravity) | 100 / 500 / 1000 / 5000 / 10000
+
 5 | Bouncing boxes | BoxCollider2D | Rigidbody2D | Yes movement  (bouncing) | 100 / 500 / 1000 / 5000 / 10000
+
 6 | Bouncing circles | CircleCollider2D | Rigidbody2D | Yes movement  (bouncing) | 100 / 500 / 1000 / 5000 / 10000
 
 
