@@ -67,31 +67,34 @@ Each scenario was measured for 10 seconds. The FPS readings were averaged over t
 # Results
 [AT_Test_Results.xlsx](https://github.com/user-attachments/files/20970329/AT_Test_Results.xlsx)
 
-![UnityChart](https://github.com/user-attachments/assets/cb26bd88-c5c2-4b83-ac24-e42eb492cf3f)
+![UnityChart](https://github.com/user-attachments/assets/37f7d420-3e7e-4aaa-af0d-df33887eaf24)
 
-![GodotChart](https://github.com/user-attachments/assets/a84cdf17-1971-48f5-8117-6c22650ab7e4)
+![GodotChart2](https://github.com/user-attachments/assets/048d6624-4aae-499f-a255-44288fa5cf49)
 
-![TotalChart](https://github.com/user-attachments/assets/5c67e985-4df5-44b6-a38e-c44992c71d16)
+![TotalChart2](https://github.com/user-attachments/assets/a8a7913d-29fc-49a0-8f40-ee627465830b)
 
 
 # Evaluation
-1. Unity maintains high FPS across (almost) all scenarios)
-- Unity consistently achieves FPS well above 300, even with 1000 objects.
-- Slight dips are visible as object count increases, but performance remains smooth.
-- Rectangle colliders perform slightly better than circle colliders at higher object counts.
-2. Godot caps around 60 FPS
-- It may have a vsync cap or internal framerate limiter enabled by default.
-- When object count rises above 1000, Godot's FPS dips, suggesting stable but capped performance.
-3. FPS is not linear to object count
-- Unity shows minor performance degradation as objects increase (especially from 500 to 1000).
-- Godot’s FPS remains almost flat, which can mask the real cost of physics calculations if not uncapped.
+1. Godot generally outperforms Unity
+- Across almost all object counts and movement types, Godot consistently shows higher FPS, especially with lower object counts (100–1000).
+- This trend is true for both Circle and Rectangle colliders.
+2. Performance drops as object count increases
+- FPS decreases as the object count grows from 100 → 10,000.
+- This drop is more significant in Unity—Unity's bars decline much more steeply at 5000 and 10,000 objects.
+3. Movement types impact performance
+- Static objects always perform better (higher FPS) than Falling or Bouncing.
+- Among dynamic types, Falling tends to perform slightly better than Bouncing, likely due to fewer collision events.
+4. Collider shape has an effect
+- In Godot, the difference between Circle and Rectangle colliders is small but consistent, with Rectangle colliders often slightly outperforming Circles.
+- In Unity, performance between colliders is closer, but still shows minor variation.
 
 
 # Conclusion
-- Unity outperforms Godot in raw FPS under identical 2D collision scenarios, especially with higher object counts.
-- Godot maintains consistent but capped FPS, likely due to built-in settings such as vsync or framerate limiting.
-- This indicates that Unity may be better suited for 2D games with high collision workloads if raw performance is a key factor.
-- Godot, while stable, may require advanced configuration to uncap framerate and more accurately reflect its physics engine’s raw performance.
+- Godot has better 2D collision detection performance overall, especially in low- to mid-object-count tests.
+- Unity's performance degrades more sharply as object count increases, which could be due to less optimized 2D physics for larger scenes.
+- The choice of collider type and movement behavior affects performance but not drastically compared to object count.
+- For projects requiring high object counts and real-time physics, Unity appears to be better with 2D physics.
+
 
 
 # References
